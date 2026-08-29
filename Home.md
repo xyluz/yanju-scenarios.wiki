@@ -1,6 +1,6 @@
 # yanju-scenarios
 
-This repository is the **open-source scene pack** for [Yanjú](https://github.com/xyluz/yanju) — not the CLI itself. Each folder is one disposable incident: a broken local stack you diagnose and repair.
+This repository is the **open-source scene pack** for [Yanjú](https://yanju.dev) — not the CLI itself. Each folder is one disposable incident: a broken local stack you diagnose and repair.
 
 Yanjú is local-first. Scenes run on your Docker engine. No accounts, no sign-up, no telemetry.
 
